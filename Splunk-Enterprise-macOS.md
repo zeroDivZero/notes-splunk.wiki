@@ -1,28 +1,26 @@
-# SPLUNK ENTERPRISE (macOS)
-
-## Default Location
+# Default Location
 
 `/Applications/Splunk/`
 
-## Command Line Interface
+# Command Line Interface
 
 `bin/`
 
-### Start
+## Start
 `./splunk start`
 
 (default at `localhost:8000`)
 
-### Stop
+## Stop
 `./splunk stop`
 
-### Restart
+## Restart
 `./splunk restart`
 
-### Status
+## Status
 `./splunk status`
 
-### Help
+## Help
 `./splunk help`
 
 E.g., list all commands: `./splunk help commands`
